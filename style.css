@@ -1,0 +1,28 @@
+body{
+    background-color: rgb(231, 226, 218);
+}
+h1{
+    color: rgb(13, 11, 31);
+    background-color: rgb(166, 166, 196);
+}
+#info{
+    float: right;
+}
+canvas{
+    border: 5px, solid rgb(135, 135, 179);
+    border-radius: 20px;
+    animation-name: animation;
+    animation-duration: 4s;
+    margin-top: 50px;
+    animation-iteration-count: infinite;
+    
+}
+@keyframes animation{
+    from {box-shadow: 1px 1px 38px red;}
+    to {box-shadow: 1px 1px 38px purple;}
+    
+}
+p{
+    padding-top: 10px;
+    font-size: 25px;
+}
